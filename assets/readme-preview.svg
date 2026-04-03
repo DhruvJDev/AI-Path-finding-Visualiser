@@ -1,0 +1,85 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F7F3E7" />
+            <stop offset="100%" stop-color="#EFEADF" />
+        </linearGradient>
+        <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#F8F5EC" stop-opacity="0.9" />
+        </linearGradient>
+    </defs>
+
+    <rect width="1200" height="620" rx="28" fill="url(#bg)" />
+    <circle cx="110" cy="80" r="72" fill="#D4EBE4" fill-opacity="0.55" />
+    <circle cx="1070" cy="110" r="90" fill="#F9D7C4" fill-opacity="0.45" />
+
+    <rect x="32" y="28" width="1136" height="564" rx="24" fill="url(#panel)" stroke="#C9BEAB" stroke-opacity="0.55" />
+
+    <rect x="60" y="56" width="1080" height="54" rx="16" fill="#FFFFFF" fill-opacity="0.7" stroke="#D6CEBF" />
+    <rect x="80" y="73" width="280" height="18" rx="9" fill="#17202B" fill-opacity="0.9" />
+    <rect x="370" y="74" width="106" height="16" rx="8" fill="#BFD8F3" />
+    <rect x="1000" y="71" width="104" height="22" rx="11" fill="#1D9E75" />
+
+    <rect x="60" y="130" width="720" height="430" rx="18" fill="#FCFAF4" stroke="#D8D0C1" />
+    <g stroke="#D8D0C1" stroke-width="1">
+        <path d="M60 166H780" />
+        <path d="M60 202H780" />
+        <path d="M60 238H780" />
+        <path d="M60 274H780" />
+        <path d="M60 310H780" />
+        <path d="M60 346H780" />
+        <path d="M60 382H780" />
+        <path d="M60 418H780" />
+        <path d="M60 454H780" />
+        <path d="M60 490H780" />
+        <path d="M60 526H780" />
+        <path d="M100 130V560" />
+        <path d="M140 130V560" />
+        <path d="M180 130V560" />
+        <path d="M220 130V560" />
+        <path d="M260 130V560" />
+        <path d="M300 130V560" />
+        <path d="M340 130V560" />
+        <path d="M380 130V560" />
+        <path d="M420 130V560" />
+        <path d="M460 130V560" />
+        <path d="M500 130V560" />
+        <path d="M540 130V560" />
+        <path d="M580 130V560" />
+        <path d="M620 130V560" />
+        <path d="M660 130V560" />
+        <path d="M700 130V560" />
+        <path d="M740 130V560" />
+    </g>
+
+    <rect x="150" y="210" width="500" height="120" rx="2" fill="#8A7BDD" fill-opacity="0.92" />
+    <rect x="150" y="242" width="520" height="220" rx="2" fill="#B5D4F4" fill-opacity="0.95" />
+    <rect x="150" y="210" width="28" height="28" rx="2" fill="#1D9E75" />
+    <rect x="640" y="434" width="28" height="28" rx="2" fill="#D85A30" />
+    <text x="164" y="229" font-family="Arial, sans-serif" font-size="15" fill="#0E1712">S</text>
+    <text x="649" y="454" font-family="Arial, sans-serif" font-size="15" fill="#3E1E10">E</text>
+
+    <rect x="812" y="130" width="328" height="190" rx="18" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8D0C1" />
+    <text x="838" y="168" font-family="Arial, sans-serif" font-size="20" font-weight="700"
+        fill="#17202B">Definition</text>
+    <rect x="838" y="188" width="220" height="14" rx="7" fill="#D6CEBF" />
+    <rect x="838" y="214" width="248" height="14" rx="7" fill="#D6CEBF" />
+    <rect x="838" y="240" width="198" height="14" rx="7" fill="#D6CEBF" />
+    <rect x="838" y="276" width="88" height="28" rx="14" fill="#7F77DD" />
+
+    <rect x="812" y="340" width="328" height="220" rx="18" fill="#FFFFFF" fill-opacity="0.72" stroke="#D8D0C1" />
+    <text x="838" y="378" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#17202B">Results</text>
+    <rect x="838" y="400" width="120" height="66" rx="14" fill="#F7F5EE" stroke="#DDD8CB" />
+    <rect x="970" y="400" width="120" height="66" rx="14" fill="#F7F5EE" stroke="#DDD8CB" />
+    <rect x="838" y="476" width="120" height="66" rx="14" fill="#F7F5EE" stroke="#DDD8CB" />
+    <rect x="970" y="476" width="120" height="66" rx="14" fill="#F7F5EE" stroke="#DDD8CB" />
+    <rect x="854" y="420" width="72" height="12" rx="6" fill="#B9AFA0" />
+    <rect x="854" y="442" width="42" height="18" rx="9" fill="#1D9E75" />
+    <rect x="986" y="420" width="72" height="12" rx="6" fill="#B9AFA0" />
+    <rect x="986" y="442" width="44" height="18" rx="9" fill="#7F77DD" />
+    <rect x="854" y="496" width="72" height="12" rx="6" fill="#B9AFA0" />
+    <rect x="854" y="518" width="52" height="18" rx="9" fill="#D85A30" />
+    <rect x="986" y="496" width="72" height="12" rx="6" fill="#B9AFA0" />
+    <rect x="986" y="518" width="58" height="18" rx="9" fill="#2B3440" />
+</svg>
