@@ -284,6 +284,7 @@ export default function App()
   const [cellStates, setCellStates] = useState({});
   const [mouseDown, setMouseDown] = useState(false);
   const [speed, setSpeed] = useState(18);
+  const [showValues, setShowValues] = useState(true);
   const animRef = useRef([]);
   const runningRef = useRef(false);
 
@@ -429,6 +430,15 @@ export default function App()
     return "0.5px solid var(--color-border-tertiary)";
   };
 
+  const getCellValue = (r, c) =>
+  {
+    const isStart = r === start.row && c === start.col;
+    const isEnd = r === end.row && c === end.col;
+    if (isStart || isEnd) return "";
+    if (grid[r]?.[c]?.type === "wall") return "";
+    return String(heuristic({ row: r, col: c }, end));
+  };
+
   const caseColors = { "Best Case": "#1D9E75", "Average Case": "#7F77DD", "Worst Case": "#E24B4A" };
 
   return (
@@ -499,6 +509,15 @@ export default function App()
               onChange={e => setSpeed(Number(e.target.value))} style={{ width: 80 }} />
           </div>
 
+          <button className="chip-btn" onClick={() => setShowValues(prev => !prev)} style={{
+            fontWeight: showValues ? 600 : 500,
+            background: showValues ? "#E5E2D6" : "rgba(255,255,255,0.76)",
+            color: "var(--color-text-primary)",
+            border: showValues ? "1px solid var(--color-border-primary)" : "1px solid rgba(181, 173, 160, 0.6)",
+          }}>
+            {showValues ? "Hide Values" : "Show Values"}
+          </button>
+
           {/* Action buttons */}
           <button className="action-btn primary" onClick={visualize} disabled={isRunning} style={{
             fontWeight: 600,
@@ -555,8 +574,20 @@ export default function App()
                         onMouseUp={() => setMouseDown(false)}
                         onMouseEnter={() => { if (mouseDown && tool === "wall") handleCellInteract(r, c); }}
                       >
-                        {isStart ? <span style={{ fontSize: 12, lineHeight: 1 }}>S</span> : null}
-                        {isEnd ? <span style={{ fontSize: 12, lineHeight: 1 }}>E</span> : null}
+                        {isStart ? <span style={{ fontSize: 12, lineHeight: 1, fontWeight: 700 }}>S</span> : null}
+                        {isEnd ? <span style={{ fontSize: 12, lineHeight: 1, fontWeight: 700 }}>E</span> : null}
+                        {!isStart && !isEnd && showValues ? (
+                          <span style={{
+                            fontSize: 9,
+                            lineHeight: 1,
+                            fontWeight: 500,
+                            color: cellStates[`${r},${c}`] ? "#1A2736" : "#758192",
+                            opacity: 0.95,
+                            pointerEvents: "none",
+                          }}>
+                            {getCellValue(r, c)}
+                          </span>
+                        ) : null}
                       </div>
                     );
                   })
