@@ -288,6 +288,21 @@ export default function App()
   const animRef = useRef([]);
   const runningRef = useRef(false);
 
+  useEffect(() =>
+  {
+    if (!mouseDown)
+    {
+      document.body.style.userSelect = "";
+      return;
+    }
+
+    document.body.style.userSelect = "none";
+    return () =>
+    {
+      document.body.style.userSelect = "";
+    };
+  }, [mouseDown]);
+
   const clearVisualization = useCallback(() =>
   {
     animRef.current.forEach(clearTimeout);
@@ -570,7 +585,12 @@ export default function App()
                           fontSize: 14,
                           transition: bg === COLORS.empty || bg === COLORS.wall ? "none" : "background 0.15s",
                         }}
-                        onMouseDown={() => { setMouseDown(true); handleCellInteract(r, c); }}
+                        onMouseDown={(e) =>
+                        {
+                          e.preventDefault();
+                          setMouseDown(true);
+                          handleCellInteract(r, c);
+                        }}
                         onMouseUp={() => setMouseDown(false)}
                         onMouseEnter={() => { if (mouseDown && tool === "wall") handleCellInteract(r, c); }}
                       >
