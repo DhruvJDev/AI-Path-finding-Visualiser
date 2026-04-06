@@ -450,7 +450,6 @@ export default function App()
     const isStart = r === start.row && c === start.col;
     const isEnd = r === end.row && c === end.col;
     if (isStart || isEnd) return "";
-    if (grid[r]?.[c]?.type === "wall") return "";
     return String(heuristic({ row: r, col: c }, end));
   };
 
@@ -601,7 +600,7 @@ export default function App()
                             fontSize: 9,
                             lineHeight: 1,
                             fontWeight: 500,
-                            color: cellStates[`${r},${c}`] ? "#1A2736" : "#758192",
+                            color: grid[r]?.[c]?.type === "wall" ? "#FFFFFF" : (cellStates[`${r},${c}`] ? "#1A2736" : "#758192"),
                             opacity: 0.95,
                             pointerEvents: "none",
                           }}>
