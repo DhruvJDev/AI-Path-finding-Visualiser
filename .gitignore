@@ -23,3 +23,10 @@ pnpm-debug.log*
 # misc
 tmp/
 temp/
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/

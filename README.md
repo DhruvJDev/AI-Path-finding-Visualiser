@@ -1,89 +1,72 @@
-# AI Pathfinding Visualizer
+# AI Pathfinding Visualizer (Python)
 
-An interactive pathfinding visualizer built with React and Vite.
+An interactive pathfinding visualizer implemented in Python with Pygame.
 
-## How It Works
+## What Changed
 
-1. Choose an algorithm and a case mode from the top controls.
-2. Pick the drawing tool, then place the start node, end node, and walls on the grid.
-3. Click Visualize to animate the search process.
-4. Review the results in the right panel, including visited nodes, path length, and time complexity.
+This project has been migrated from a JavaScript/React app to a Python desktop app.
+The algorithms and behavior are preserved, including:
 
-<img src="./assets/readme-preview.svg" alt="AI Pathfinding Visualizer preview" width="100%" />
-
-## View
-
-<img src="./assets/1.png" alt="Start/End Node" width="100%" />
-
-<img src="./assets/2.png" alt="BFS Best Cas" width="100%" />
-
-<img src="./assets/3.png" alt="With Obstacal" width="100%" />
-
-## Features
-
-- Visualize multiple algorithms: BFS, DFS, A*, Hill Climbing, Best First, MiniMax
-- Draw or erase walls on the grid
-- Set Start and End nodes
-- Choose Best, Average, or Worst case mode
-- Animated traversal and path rendering
-- Result panel with path metrics and time complexity summary
+- BFS, DFS, A*, Hill Climbing, Best First, MiniMax
+- Best, Average, and Worst case modes
+- Interactive wall drawing and Start/End placement
+- Animated visited order and final path
+- Runtime metrics and time-complexity panel
 
 ## Tech Stack
 
-- React
-- Vite
+- Python 3.10+
+- Pygame
 
-## Getting Started
+## Setup
 
-### Prerequisites
-
-- Node.js 18+ (recommended)
-- npm
-
-### Install
+1. Create and activate a virtual environment (recommended):
 
 ```bash
-npm install
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-### Run Dev Server
+2. Install dependencies:
 
 ```bash
-npm run dev
+pip install -r requirements.txt
 ```
 
-Open the local URL shown in the terminal (usually http://localhost:5173).
-
-### Build for Production
+3. Run the visualizer:
 
 ```bash
-npm run build
+python pathfinding_visualizer.py
 ```
 
-### Preview Production Build
+## Controls
 
-```bash
-npm run preview
-```
+- Mouse Left: Draw/apply selected tool on grid
+- Mouse Right: Erase wall
+- 1-6: Select algorithm
+- B / A / W: Best / Average / Worst case mode
+- D / S / E: Tool = Wall / Start / End
+- Space: Visualize
+- C: Clear path animation
+- R: Reset entire grid
+- Up / Down: Increase or decrease animation speed
+- V: Show/hide heuristic values
+- Esc: Quit
 
 ## Project Structure
 
 ```text
 .
+├── pathfinding_visualizer.py
+├── requirements.txt
 ├── assets/
-│   ├── readme-preview.svg
-│   └── readme-results.svg
-├── ai-pathfinding-visualizer.jsx
-├── index.html
-├── src/
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── package.json
+├── ai-pathfinding-visualizer.jsx   # legacy JS source
+├── src/                            # legacy JS source
+├── package.json                    # legacy JS metadata
 └── README.md
 ```
 
 ## Notes
 
-- The main visualizer component is defined in ai-pathfinding-visualizer.jsx and re-exported through src/App.jsx.
-- UI is responsive and uses a right-side panel for definition and results on larger screens.
+- The Python app is now the primary implementation.
+- Legacy JavaScript files are kept for reference and can be removed later if you want a Python-only repository.
